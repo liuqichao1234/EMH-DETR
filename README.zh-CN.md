@@ -20,16 +20,6 @@
 | `ultralytics/cfg/models/rtdetr/rtdetr-r18.yaml` | ResNet18 基线配置 |
 | `ultralytics/cfg/models/rtdetr/rtdetr-MSAE-HAM-ASF.yaml` | 改进模型配置 |
 
-## 实验结果
-
-论文报告的 TB 数据集结果：
-
-| Precision | Recall | mAP@50 | mAP@50:95 |
-| ---: | ---: | ---: | ---: |
-| 94.2% | 88.1% | 93.9% | 51.2% |
-
-上述结果尚未使用当前源码快照重新训练验证。
-
 ## 实验设置
 
 论文采用从零训练 400 epochs、输入分辨率 640×640、AdamW 优化器，恒定学习率 0.0001，betas=(0.9, 0.999)，weight decay=0.0001，batch size=6，数据加载 workers=12，随机种子为 0、42、2024。推理速度在 NVIDIA RTX 4090 D（24 GB）上使用 PyTorch FP32 测量，不使用 TensorRT 或 FP16 加速。

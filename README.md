@@ -22,16 +22,6 @@ ultralytics/
     └── rtdetr-MSAE-HAM-ASF.yaml                 # Proposed model configuration
 ```
 
-## Results
-
-TB dataset results reported in the manuscript:
-
-| Precision | Recall | mAP@50 | mAP@50:95 |
-| ---: | ---: | ---: | ---: |
-| 94.2% | 88.1% | 93.9% | 51.2% |
-
-These results have not been reproduced from this source snapshot.
-
 ## Experimental settings
 
 The manuscript reports training from scratch for 400 epochs at 640 × 640 resolution, using AdamW with a constant learning rate of 0.0001, betas (0.9, 0.999), weight decay 0.0001, batch size 6, and 12 data-loading workers. Random seeds are 0, 42, and 2024. Inference speed is measured using PyTorch FP32 on an NVIDIA RTX 4090 D (24 GB), without TensorRT or FP16 acceleration.
